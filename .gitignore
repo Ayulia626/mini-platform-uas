@@ -1,0 +1,4 @@
+﻿cloudflared.exe
+secrets/
+backup/
+*.bak
