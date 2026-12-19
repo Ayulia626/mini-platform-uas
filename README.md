@@ -3,7 +3,7 @@
 Aplikasi web PHP dengan database PostgreSQL yang dijalankan menggunakan container Docker dan terhubung ke database PostgreSQL di **Neon**.
 
 ## Akses Publik & Database
-- **Link Tunnel Sementara:** `https://seminar-interesting-overcome-excessive.trycloudflare.com` (aktif selama container Docker dan proses `cloudflared` berjalan)
+- **Link Tunnel Sementara:** `https://use-scratch-checks-beast.trycloudflare.com` (aktif selama container Docker dan proses `cloudflared` berjalan)
 - **Database:** PostgreSQL di Neon (`neondb`), inisialisasi tabel dan data awal menggunakan file `scripts/init-db.sql
 
 ## Fitur Utama
